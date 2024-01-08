@@ -28,4 +28,6 @@ The process here is very similar to starting a client, you simply just need to c
 
 ![image](https://github.com/Jaskowicz1/RCONUE/assets/46899449/fc73baeb-a99a-4e44-a7ce-2e4ac291fa04)
 
-You should note that the password CAN NOT be empty, there has to be a password.
+**You should note that the password CAN NOT be empty, there has to be a password.**
+
+From here, we can now connect to it from an external source and see that the connection was successfuly and doing "/test" gave us our custom answer and "/help" gave us the generic answer!
